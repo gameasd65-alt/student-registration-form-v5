@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ระบบคำนวณค่าเข้าชมสถานที่ท่องเที่ยวและตรวจสอบสิทธิ์</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-100 text-gray-800 p-6">
+
+  <div class="max-w-md mx-auto bg-white p-6 rounded-xl shadow border space-y-4">
+    <h2 class="text-xl font-bold">ระบบคำนวณค่าเข้าชมสถานที่ท่องเที่ยวและตรวจสอบสิทธิ์</h2>
+
+    <div>
+      <label for="visitorAge" class="block text-sm mb-1">อายุผู้เข้าชม</label>
+      <input type="number" id="visitorAge" class="w-full border rounded px-3 py-2" placeholder="เช่น 20">
+    </div>
+
+    <div>
+      <label for="ticketQty" class="block text-sm mb-1">จำนวนบัตรที่ต้องการจอง</label>
+      <input type="number" id="ticketQty" class="w-full border rounded px-3 py-2" placeholder="เช่น 3">
+    </div>
+
+    <button id="btnCalculate" type="button" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 cursor-pointer">
+      คำนวณค่าบริการ
+    </button>
+
+    <p id="summaryResult" class="font-semibold text-gray-900"></p>
+    <p id="alertMessage" class="text-sm text-red-600"></p>
+  </div>
+
+  <!-- เชื่อมโยงไฟล์ JavaScript ภายนอก -->
+  <script src="script.js"></script>
+
+</body>
+</html>
